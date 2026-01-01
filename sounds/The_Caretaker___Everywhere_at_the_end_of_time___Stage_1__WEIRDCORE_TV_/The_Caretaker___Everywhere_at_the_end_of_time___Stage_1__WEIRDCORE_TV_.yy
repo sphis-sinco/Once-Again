@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"The_Caretaker___Everywhere_at_the_end_of_time___Stage_1__WEIRDCORE_TV_",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":3,
+  "compressionQuality":0,
+  "conversionMode":0,
+  "duration":2483.56,
+  "exportDir":"",
+  "name":"The_Caretaker___Everywhere_at_the_end_of_time___Stage_1__WEIRDCORE_TV_",
+  "parent":{
+    "name":"ABurningMemory",
+    "path":"ABurningMemory.yyp",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":5512,
+  "soundFile":"The_Caretaker___Everywhere_at_the_end_of_time___Stage_1__WEIRDCORE_TV_.mp3",
+  "volume":0.062,
+}
